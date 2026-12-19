@@ -1,0 +1,713 @@
+{
+  "mode": "model",
+  "documents": 3,
+  "rows": [
+    {
+      "document": "water",
+      "question": "What was March rainfall?",
+      "expected_answer": "14 mm.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "The March rainfall was 14 mm.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "water_p2_e7",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 2 Monthly rainfall | mm 14 March 22 April 30 May",
+          "bbox": [
+            0.1092436974789916,
+            0.166270783847981,
+            0.6890756302521008,
+            0.38004750593824227
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 2245,
+        "tokens_out": 138,
+        "cost_usd": 0.0,
+        "latency_ms": 2918,
+        "stage_ms": {
+          "planner": 4,
+          "search": 1,
+          "draft": 1310,
+          "verifier": 1603
+        },
+        "cost_by_stage": {
+          "draft": 0.0,
+          "verifier": 0.0
+        }
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 4
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 3 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "draft",
+          "detail": "Prepared answer from retrieved evidence",
+          "duration_ms": 1310
+        },
+        {
+          "tool": "verifier",
+          "detail": "The chart data clearly specifies that the March rainfall is 14 mm.",
+          "duration_ms": 1603
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "What was April rainfall?",
+      "expected_answer": "22 mm.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "The rainfall in April was 22 mm.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "water_p2_e7",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 2 Monthly rainfall | mm 14 March 22 April 30 May",
+          "bbox": [
+            0.1092436974789916,
+            0.166270783847981,
+            0.6890756302521008,
+            0.38004750593824227
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 2246,
+        "tokens_out": 116,
+        "cost_usd": 0.0,
+        "latency_ms": 2460,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "draft": 1267,
+          "verifier": 1190
+        },
+        "cost_by_stage": {
+          "draft": 0.0,
+          "verifier": 0.0
+        }
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 2
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 3 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "draft",
+          "detail": "Prepared answer from retrieved evidence",
+          "duration_ms": 1267
+        },
+        {
+          "tool": "verifier",
+          "detail": "The chart data explicitly lists the rainfall for April as 22.0 mm.",
+          "duration_ms": 1190
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "Which month had the highest rainfall?",
+      "expected_answer": "May, at 30 mm.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "May had the highest rainfall with 30 mm.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "water_p2_e7",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 2 Monthly rainfall | mm 14 March 22 April 30 May",
+          "bbox": [
+            0.1092436974789916,
+            0.166270783847981,
+            0.6890756302521008,
+            0.38004750593824227
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 2069,
+        "tokens_out": 163,
+        "cost_usd": 0.0,
+        "latency_ms": 1649,
+        "stage_ms": {
+          "planner": 3,
+          "search": 0,
+          "draft": 961,
+          "verifier": 685
+        },
+        "cost_by_stage": {
+          "draft": 0.0,
+          "verifier": 0.0
+        }
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 2 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "draft",
+          "detail": "Prepared answer from retrieved evidence",
+          "duration_ms": 961
+        },
+        {
+          "tool": "verifier",
+          "detail": "According to the chart data provided, the rainfall for March is 14 mm, April is 22 mm, and May is 30 mm. Therefore, May has the highest rainfall.",
+          "duration_ms": 685
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "How did rainfall trend across months?",
+      "expected_answer": "Rainfall rose from 14 to 22 to 30 mm.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "Monthly rainfall showed a consistent upward trend from March to May, increasing from 14 mm in March to 22 mm in April, and reaching 30 mm in May.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "water_p2_e7",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 2 Monthly rainfall | mm 14 March 22 April 30 May",
+          "bbox": [
+            0.1092436974789916,
+            0.166270783847981,
+            0.6890756302521008,
+            0.38004750593824227
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 4303,
+        "tokens_out": 161,
+        "cost_usd": 0.0,
+        "latency_ms": 3558,
+        "stage_ms": {
+          "planner": 5,
+          "search": 1,
+          "crop": 14,
+          "draft": 2254,
+          "verifier": 1283
+        },
+        "cost_by_stage": {
+          "draft": 0.0,
+          "verifier": 0.0
+        }
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected visual workflow",
+          "duration_ms": 5
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 2 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "crop",
+          "detail": "Read visual on page 2",
+          "duration_ms": 14
+        },
+        {
+          "tool": "draft",
+          "detail": "Prepared answer from retrieved evidence",
+          "duration_ms": 2254
+        },
+        {
+          "tool": "verifier",
+          "detail": "The chart data confirms that rainfall was 14 mm in March, 22 mm in April, and 30 mm in May, supporting the described upward trend.",
+          "duration_ms": 1283
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "What feeds the Filter?",
+      "expected_answer": "Intake feeds the Filter.",
+      "expected_pages": [
+        3
+      ],
+      "actual": "The Intake feeds the Filter.",
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "water_p3_e3",
+          "kind": "text",
+          "evidence_text": "Figure 1. Intake feeds the Filter. The Filter sends data to the Tank.",
+          "bbox": [
+            0.07563025210084033,
+            0.2116092672823727,
+            0.6181983755416229,
+            0.22955938416252228
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 3796,
+        "tokens_out": 97,
+        "cost_usd": 0.0,
+        "latency_ms": 2896,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "page": 42,
+          "draft": 1990,
+          "verifier": 859
+        },
+        "cost_by_stage": {
+          "draft": 0.0,
+          "verifier": 0.0
+        }
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 3 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "page",
+          "detail": "Read page 3 to preserve column alignment",
+          "duration_ms": 42
+        },
+        {
+          "tool": "draft",
+          "detail": "Prepared answer from retrieved evidence",
+          "duration_ms": 1990
+        },
+        {
+          "tool": "verifier",
+          "detail": "The provided text explicitly states in Figure 1 that the Intake feeds the Filter.",
+          "duration_ms": 859
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "museum",
+      "question": "What was the inspection date?",
+      "expected_answer": "8 June 2025.",
+      "expected_pages": [
+        3
+      ],
+      "actual": "8 June 2025",
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "museum_p3_e1",
+          "kind": "text",
+          "evidence_text": "Inspection date: 8 June 2025",
+          "bbox": [
+            0.0957983193277311,
+            0.07957244655581948,
+            0.47983193277310926,
+            0.0997624703087886
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 1188,
+        "tokens_out": 109,
+        "cost_usd": 0.0,
+        "latency_ms": 1942,
+        "stage_ms": {
+          "planner": 3,
+          "search": 0,
+          "draft": 997,
+          "verifier": 942
+        },
+        "cost_by_stage": {
+          "draft": 0.0,
+          "verifier": 0.0
+        }
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 1 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "draft",
+          "detail": "Prepared answer from retrieved evidence",
+          "duration_ms": 997
+        },
+        {
+          "tool": "verifier",
+          "detail": "The evidence provided explicitly states 'Inspection date: 8 June 2025', which directly supports the answer.",
+          "duration_ms": 942
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "museum",
+      "question": "Who was the inspector?",
+      "expected_answer": "Leo Carter.",
+      "expected_pages": [
+        3
+      ],
+      "actual": "The inspector was Leo Carter.",
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "museum_p3_e2",
+          "kind": "text",
+          "evidence_text": "Inspector: Leo Carter",
+          "bbox": [
+            0.0949579831932773,
+            0.12232779097387174,
+            0.3445378151260504,
+            0.14073634204275534
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 1184,
+        "tokens_out": 132,
+        "cost_usd": 0.0,
+        "latency_ms": 2019,
+        "stage_ms": {
+          "planner": 4,
+          "search": 1,
+          "draft": 1400,
+          "verifier": 615
+        },
+        "cost_by_stage": {
+          "draft": 0.0,
+          "verifier": 0.0
+        }
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 4
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 1 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "draft",
+          "detail": "Prepared answer from retrieved evidence",
+          "duration_ms": 1400
+        },
+        {
+          "tool": "verifier",
+          "detail": "The provided text explicitly states 'Inspector: Leo Carter', which directly supports the claim that the inspector was Leo Carter.",
+          "duration_ms": 615
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "In the chart on page 2, what was May rainfall?",
+      "expected_answer": "30 mm.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "May rainfall was 30 mm.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "water_p2_e7",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 2 Monthly rainfall | mm 14 March 22 April 30 May",
+          "bbox": [
+            0.1092436974789916,
+            0.166270783847981,
+            0.6890756302521008,
+            0.38004750593824227
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 5374,
+        "tokens_out": 125,
+        "cost_usd": 0.0,
+        "latency_ms": 2493,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "page": 35,
+          "draft": 1319,
+          "verifier": 1137
+        },
+        "cost_by_stage": {
+          "draft": 0.0,
+          "verifier": 0.0
+        }
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected visual workflow",
+          "duration_ms": 2
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 8 elements from page 2",
+          "duration_ms": 0
+        },
+        {
+          "tool": "page",
+          "detail": "Read page 2 in full",
+          "duration_ms": 35
+        },
+        {
+          "tool": "draft",
+          "detail": "Prepared answer from retrieved evidence",
+          "duration_ms": 1319
+        },
+        {
+          "tool": "verifier",
+          "detail": "The chart on page 2 explicitly shows the bar for 'May' with the value '30' above it.",
+          "duration_ms": 1137
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "In the diagram on page 4, what connects Reservoir to Outlet?",
+      "expected_answer": "The Pump.",
+      "expected_pages": [
+        4
+      ],
+      "actual": "In the diagram, a Pump is positioned between the Reservoir and the Outlet, connecting them.",
+      "evidence": [
+        {
+          "page": 4,
+          "element_id": "water_p4_e4",
+          "kind": "figure",
+          "evidence_text": "Chart or diagram on page 4 Distribution diagram Reservoir Pump Outlet",
+          "bbox": [
+            0.07563025210084033,
+            0.13064133016627077,
+            0.865546218487395,
+            0.1840855106888361
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 4134,
+        "tokens_out": 121,
+        "cost_usd": 0.0,
+        "latency_ms": 2503,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "page": 37,
+          "draft": 1263,
+          "verifier": 1201
+        },
+        "cost_by_stage": {
+          "draft": 0.0,
+          "verifier": 0.0
+        }
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected visual workflow",
+          "duration_ms": 2
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 5 elements from page 4",
+          "duration_ms": 0
+        },
+        {
+          "tool": "page",
+          "detail": "Read page 4 in full",
+          "duration_ms": 37
+        },
+        {
+          "tool": "draft",
+          "detail": "Prepared answer from retrieved evidence",
+          "duration_ms": 1263
+        },
+        {
+          "tool": "verifier",
+          "detail": "The diagram on page 4 clearly shows a flow from Reservoir to Pump, and then from Pump to Outlet, indicating that the Pump connects the Reservoir to the Outlet.",
+          "duration_ms": 1201
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "museum",
+      "question": "What was the 2024 count for Drawings in the table on page 4?",
+      "expected_answer": "73 drawings.",
+      "expected_pages": [
+        4
+      ],
+      "actual": "The 2024 count for Drawings is 73.",
+      "evidence": [
+        {
+          "page": 4,
+          "element_id": "museum_p4_e0",
+          "kind": "figure",
+          "evidence_text": "Scanned page 4",
+          "bbox": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 3347,
+        "tokens_out": 116,
+        "cost_usd": 0.0,
+        "latency_ms": 3918,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "page": 87,
+          "draft": 2597,
+          "verifier": 1233
+        },
+        "cost_by_stage": {
+          "draft": 0.0,
+          "verifier": 0.0
+        }
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected table workflow",
+          "duration_ms": 2
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 7 elements from page 4",
+          "duration_ms": 0
+        },
+        {
+          "tool": "page",
+          "detail": "Read page 4 in full",
+          "duration_ms": 87
+        },
+        {
+          "tool": "draft",
+          "detail": "Prepared answer from retrieved evidence",
+          "duration_ms": 2597
+        },
+        {
+          "tool": "verifier",
+          "detail": "The table on page 4 clearly shows the row 'Drawings' and column '2024' intersecting at the value 73.",
+          "duration_ms": 1233
+        }
+      ],
+      "abstain_reason": null
+    }
+  ],
+  "structural_checks": {
+    "merged_cells": true,
+    "continued_table": true,
+    "column_reading_order": true
+  },
+  "demo_evaluation": null,
+  "accuracy": 1.0
+}

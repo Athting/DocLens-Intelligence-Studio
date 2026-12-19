@@ -1,0 +1,43 @@
+.navheading{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.navheading .navlabel{padding-bottom:0}
+.collapsebtn{width:26px;height:26px;display:grid;place-items:center;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--muted);font-size:20px;line-height:1}
+.nav{min-width:0}
+.nav svg,.brandmark,.sideicon{flex-shrink:0}
+.nav span,.brand>div,.sidebottom>div:last-child{min-width:0;white-space:normal;overflow-wrap:anywhere}
+.shell.sidebarcollapsed .sidebar{width:66px;padding-left:10px;padding-right:10px}
+.sidebarcollapsed .brand{padding:0 1px 22px}
+.sidebarcollapsed .brand>div,.sidebarcollapsed .nav span,.sidebarcollapsed .navlabel,.sidebarcollapsed .sidebottom>div:last-child{display:none}
+.sidebarcollapsed .navheading{justify-content:center}
+.sidebarcollapsed .nav{justify-content:center;padding:11px 5px}
+.sidebarcollapsed .sidebottom{justify-content:center}
+.chaterror{margin:12px 0;padding:10px 12px;border:1px solid #e9b4bf;border-radius:10px;color:var(--ink);background:var(--surface)}
+.chaterror p{margin:0 0 4px}
+.thread{min-height:0}
+.workgrid,.viewer,.canvas{min-width:0}
+@media(min-width:761px) and (max-width:1050px){
+  .shell:not(.sidebarcollapsed) .sidebar{width:164px;padding-left:10px;padding-right:10px}
+  .brand{gap:8px}
+  .brand strong{font-size:20px}
+  .brandmark{width:36px;height:36px}
+  .brandmark svg{width:31px}
+  .nav{gap:8px;padding:10px 8px}
+  .nav svg{width:18px;height:18px}
+  .workgrid{grid-template-columns:66px minmax(0,1fr) minmax(235px,260px)}
+  .pages{padding-left:5px;padding-right:5px}
+  .pages .panehead{gap:3px}
+  .pages .panehead svg{width:13px}
+  .chatpane{padding:0 11px}
+  .viewtools{flex-wrap:wrap}
+}
+@media(max-width:760px){
+  .shell.sidebarcollapsed .sidebar{width:auto;padding:10px 14px}
+  .navheading{display:none}
+  .sidebarcollapsed .brand>div,.sidebarcollapsed .nav span{display:block}
+  .sidebarcollapsed .brand{padding:0 0 8px}
+  .sidebar nav{display:flex;flex-wrap:wrap}
+  .sidebarcollapsed .nav{padding:8px}
+}
+.documentactions{display:flex;align-items:center;justify-content:flex-end;gap:12px;white-space:nowrap}
+.deletebtn{border:1px solid var(--line);border-radius:7px;padding:5px 9px;background:var(--surface);color:#b33d50;font-size:12px;font-weight:600}
+.deletebtn:hover:not(:disabled){border-color:#b33d50}
+.deletebtn:disabled{opacity:.45;cursor:not-allowed}

@@ -1,0 +1,2559 @@
+{
+  "mode": "local",
+  "documents": 3,
+  "rows": [
+    {
+      "document": "transit",
+      "question": "How many passengers did the harbour service carry in 2024?",
+      "expected_answer": "84,000 passengers.",
+      "expected_pages": [
+        1
+      ],
+      "actual": "The harbour service carried 84,000 passengers in 2024.",
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "transit_p1_e1",
+          "kind": "text",
+          "evidence_text": "The harbour service carried 84,000\npassengers in 2024.\nThe ferry terminal opened in April 2021.",
+          "bbox": [
+            0.07563025210084033,
+            0.1009501459479615,
+            0.4298419599773503,
+            0.16263322988768372
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 9,
+        "stage_ms": {
+          "planner": 6,
+          "search": 1,
+          "verifier": 2
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 6
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 6 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "verifier",
+          "detail": "Matched the question to a supporting sentence",
+          "duration_ms": 2
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "transit",
+      "question": "Where is the maintenance depot?",
+      "expected_answer": "Eastport.",
+      "expected_pages": [
+        1
+      ],
+      "actual": "The maintenance depot is in Eastport.",
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "transit_p1_e2",
+          "kind": "text",
+          "evidence_text": "The fleet has six electric ferries.\nThe maintenance depot is in Eastport.",
+          "bbox": [
+            0.5378151260504201,
+            0.1009501459479615,
+            0.8774856182707458,
+            0.14158262492925142
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 2,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 2
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 1 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Matched the question to a supporting sentence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "transit",
+      "question": "How many electric ferries are in the fleet?",
+      "expected_answer": "Six electric ferries.",
+      "expected_pages": [
+        1
+      ],
+      "actual": "The fleet has six electric ferries.",
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "transit_p1_e2",
+          "kind": "text",
+          "evidence_text": "The fleet has six electric ferries.\nThe maintenance depot is in Eastport.",
+          "bbox": [
+            0.5378151260504201,
+            0.1009501459479615,
+            0.8774856182707458,
+            0.14158262492925142
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 2,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 2
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 1 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Matched the question to a supporting sentence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "transit",
+      "question": "When did the ferry terminal open?",
+      "expected_answer": "April 2021.",
+      "expected_pages": [
+        1
+      ],
+      "actual": "The ferry terminal opened in April 2021.",
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "transit_p1_e1",
+          "kind": "text",
+          "evidence_text": "The harbour service carried 84,000\npassengers in 2024.\nThe ferry terminal opened in April 2021.",
+          "bbox": [
+            0.07563025210084033,
+            0.1009501459479615,
+            0.4298419599773503,
+            0.16263322988768372
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 2
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 1 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "verifier",
+          "detail": "Matched the question to a supporting sentence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "transit",
+      "question": "What was Bay in 2024?",
+      "expected_answer": "Bay recorded 26 thousand passengers.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "Bay · 2024: 26.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "transit_p2_e10",
+          "kind": "table",
+          "evidence_text": "Route | 2023 | 2024\nBay | 20 | 26\nIsland | 18 | 22",
+          "bbox": [
+            0.6218487394957983,
+            0.8551068883610451,
+            0.907563025210084,
+            0.8907363420427553
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 5,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "table": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 6 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "table",
+          "detail": "Read table on page 2",
+          "duration_ms": 0
+        },
+        {
+          "tool": "table",
+          "detail": "Matched row and column headers",
+          "duration_ms": 1
+        },
+        {
+          "tool": "verifier",
+          "detail": "Confirmed cell against structured table",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "transit",
+      "question": "What was Port in 2024?",
+      "expected_answer": "Port recorded 16 thousand passengers.",
+      "expected_pages": [
+        3
+      ],
+      "actual": "Port · 2024: 16.",
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "transit_p3_e7",
+          "kind": "table",
+          "evidence_text": "Route | 2023 | 2024\nPort | 12 | 16",
+          "bbox": [
+            0.6218487394957983,
+            0.14845605700712589,
+            0.907563025210084,
+            0.1840855106888361
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "table": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 6 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "table",
+          "detail": "Read table on page 3",
+          "duration_ms": 0
+        },
+        {
+          "tool": "table",
+          "detail": "Matched row and column headers",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Confirmed cell against structured table",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "transit",
+      "question": "What was the increase in Bay from 2023 to 2024?",
+      "expected_answer": "6 thousand passengers.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "Bay: 6.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "transit_p2_e10",
+          "kind": "table",
+          "evidence_text": "Route | 2023 | 2024\nBay | 20 | 26\nIsland | 18 | 22",
+          "bbox": [
+            0.07563025210084033,
+            0.8194774346793349,
+            0.907563025210084,
+            0.9263657957244655
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 5,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "table": 0,
+          "calculator": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected compute workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 8 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "table",
+          "detail": "Read table on page 2",
+          "duration_ms": 0
+        },
+        {
+          "tool": "table",
+          "detail": "Read table on page 3",
+          "duration_ms": 0
+        },
+        {
+          "tool": "calculator",
+          "detail": "b-a = 6.0",
+          "duration_ms": 1
+        },
+        {
+          "tool": "verifier",
+          "detail": "Checked table values and calculation",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "transit",
+      "question": "What was the ticket price?",
+      "expected_answer": "Insufficient evidence.",
+      "expected_pages": [],
+      "actual": "(abstained)",
+      "evidence": [],
+      "evidence_status": "insufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 5,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 0 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "verifier",
+          "detail": "Insufficient supporting evidence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": "The available passages do not provide enough evidence to answer this question."
+    },
+    {
+      "document": "water",
+      "question": "How much does the reservoir store?",
+      "expected_answer": "45 megalitres.",
+      "expected_pages": [
+        1
+      ],
+      "actual": "The reservoir stores 45 megalitres.",
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "water_p1_e1",
+          "kind": "text",
+          "evidence_text": "The reservoir stores 45 megalitres. The review took place in May 2025.",
+          "bbox": [
+            0.07563025210084033,
+            0.08690617939638695,
+            0.6571696818375787,
+            0.10485629627653652
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 3,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 3 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Matched the question to a supporting sentence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "When did the review take place?",
+      "expected_answer": "May 2025.",
+      "expected_pages": [
+        1
+      ],
+      "actual": "The review took place in May 2025.",
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "water_p1_e1",
+          "kind": "text",
+          "evidence_text": "The reservoir stores 45 megalitres. The review took place in May 2025.",
+          "bbox": [
+            0.07563025210084033,
+            0.08690617939638695,
+            0.6571696818375787,
+            0.10485629627653652
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 2 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "verifier",
+          "detail": "Matched the question to a supporting sentence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "What was March rainfall?",
+      "expected_answer": "14 mm.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "March: 14 (labelled).",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "water_p2_e7",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 2 Monthly rainfall | mm 14 March 22 April 30 May",
+          "bbox": [
+            0.1092436974789916,
+            0.25546319014669316,
+            0.2184873949579832,
+            0.40806177279728323
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 5,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "chart": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 3 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "chart",
+          "detail": "Read labelled chart values",
+          "duration_ms": 1
+        },
+        {
+          "tool": "verifier",
+          "detail": "Confirmed values against chart labels",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "What was April rainfall?",
+      "expected_answer": "22 mm.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "April: 22 (labelled).",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "water_p2_e7",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 2 Monthly rainfall | mm 14 March 22 April 30 May",
+          "bbox": [
+            0.3445378151260504,
+            0.1984560642559568,
+            0.453781512605042,
+            0.40806177279728323
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 5,
+        "stage_ms": {
+          "planner": 4,
+          "search": 1,
+          "chart": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 4
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 3 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "chart",
+          "detail": "Read labelled chart values",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Confirmed values against chart labels",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "Which month had the highest rainfall?",
+      "expected_answer": "May, at 30 mm.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "May: 30 (labelled).",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "water_p2_e7",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 2 Monthly rainfall | mm 14 March 22 April 30 May",
+          "bbox": [
+            0.1092436974789916,
+            0.166270783847981,
+            0.6890756302521008,
+            0.38004750593824227
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "chart": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 2 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "chart",
+          "detail": "Read labelled chart values",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Confirmed values against chart labels",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "How did rainfall trend across months?",
+      "expected_answer": "Rainfall rose from 14 to 22 to 30 mm.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "Labelled values: March: 14, April: 22, May: 30.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "water_p2_e7",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 2 Monthly rainfall | mm 14 March 22 April 30 May",
+          "bbox": [
+            0.1092436974789916,
+            0.166270783847981,
+            0.6890756302521008,
+            0.38004750593824227
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 2,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "chart": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected visual workflow",
+          "duration_ms": 2
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 2 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "chart",
+          "detail": "Read labelled chart values",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Confirmed values against chart labels",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "What feeds the Filter?",
+      "expected_answer": "Intake feeds the Filter.",
+      "expected_pages": [
+        3
+      ],
+      "actual": "Intake feeds Filter.",
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "water_p3_e3",
+          "kind": "text",
+          "evidence_text": "Figure 1. Intake feeds the Filter. The Filter sends data to the Tank.",
+          "bbox": [
+            0.07563025210084033,
+            0.2116092672823727,
+            0.6181983755416229,
+            0.22955938416252228
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 3,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 3 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Checked the labelled relationship in the passage",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "water",
+      "question": "What is the reservoir depth?",
+      "expected_answer": "Insufficient evidence.",
+      "expected_pages": [],
+      "actual": "(abstained)",
+      "evidence": [],
+      "evidence_status": "insufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 3 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "verifier",
+          "detail": "Insufficient supporting evidence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": "The available passages do not provide enough evidence to answer this question."
+    },
+    {
+      "document": "museum",
+      "question": "When did the museum open?",
+      "expected_answer": "1998.",
+      "expected_pages": [
+        1
+      ],
+      "actual": "The museum opened in 1998.",
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "museum_p1_e1",
+          "kind": "text",
+          "evidence_text": "The museum opened in 1998. Curator: Ada Morgan.",
+          "bbox": [
+            0.07563025210084033,
+            0.09156769414978752,
+            0.5430856400177259,
+            0.1111496406609542
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 2
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 2 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Matched the question to a supporting sentence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "museum",
+      "question": "Who is the curator?",
+      "expected_answer": "Ada Morgan.",
+      "expected_pages": [
+        1
+      ],
+      "actual": "Curator: Ada Morgan.",
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "museum_p1_e1",
+          "kind": "text",
+          "evidence_text": "The museum opened in 1998. Curator: Ada Morgan.",
+          "bbox": [
+            0.07563025210084033,
+            0.09156769414978752,
+            0.5430856400177259,
+            0.1111496406609542
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 2
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 1 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "verifier",
+          "detail": "Matched the question to a supporting sentence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "museum",
+      "question": "What was Maps in 2024?",
+      "expected_answer": "48 maps.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "Maps · Year / 2024: 48.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "museum_p2_e11",
+          "kind": "table",
+          "evidence_text": "Collection | Year | Year\nCollection | 2023 | 2024\nMaps | 42 | 48\nPrints | 30 | 35",
+          "bbox": [
+            0.6722689075630253,
+            0.19002375296912113,
+            0.907563025210084,
+            0.22565320665083136
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "table": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 4 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "table",
+          "detail": "Read table on page 2",
+          "duration_ms": 0
+        },
+        {
+          "tool": "table",
+          "detail": "Matched row and column headers",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Confirmed cell against structured table",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "museum",
+      "question": "What was Prints in 2023?",
+      "expected_answer": "30 prints.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "Prints · Year / 2023: 30.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "museum_p2_e11",
+          "kind": "table",
+          "evidence_text": "Collection | Year | Year\nCollection | 2023 | 2024\nMaps | 42 | 48\nPrints | 30 | 35",
+          "bbox": [
+            0.42016806722689076,
+            0.22565320665083136,
+            0.6722689075630253,
+            0.26128266033254155
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 5,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "table": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 4 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "table",
+          "detail": "Read table on page 2",
+          "duration_ms": 0
+        },
+        {
+          "tool": "table",
+          "detail": "Matched row and column headers",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Confirmed cell against structured table",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "museum",
+      "question": "What was the increase in Maps from 2023 to 2024?",
+      "expected_answer": "6 maps.",
+      "expected_pages": [
+        2
+      ],
+      "actual": "Maps: 6.",
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "museum_p2_e11",
+          "kind": "table",
+          "evidence_text": "Collection | Year | Year\nCollection | 2023 | 2024\nMaps | 42 | 48\nPrints | 30 | 35",
+          "bbox": [
+            0.07563025210084033,
+            0.1187648456057007,
+            0.907563025210084,
+            0.26128266033254155
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 6,
+        "stage_ms": {
+          "planner": 4,
+          "search": 1,
+          "table": 0,
+          "calculator": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected compute workflow",
+          "duration_ms": 4
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 6 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "table",
+          "detail": "Read table on page 2",
+          "duration_ms": 0
+        },
+        {
+          "tool": "calculator",
+          "detail": "b-a = 6.0",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Checked table values and calculation",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "museum",
+      "question": "What was the inspection date?",
+      "expected_answer": "8 June 2025.",
+      "expected_pages": [
+        3
+      ],
+      "actual": "Inspection date: 8 June 2025",
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "museum_p3_e1",
+          "kind": "text",
+          "evidence_text": "Inspection date: 8 June 2025",
+          "bbox": [
+            0.0957983193277311,
+            0.07957244655581948,
+            0.47983193277310926,
+            0.0997624703087886
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 6,
+        "stage_ms": {
+          "planner": 5,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 5
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 1 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Matched the question to a supporting sentence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "museum",
+      "question": "Who was the inspector?",
+      "expected_answer": "Leo Carter.",
+      "expected_pages": [
+        3
+      ],
+      "actual": "Inspector: Leo Carter",
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "museum_p3_e2",
+          "kind": "text",
+          "evidence_text": "Inspector: Leo Carter",
+          "bbox": [
+            0.0949579831932773,
+            0.12232779097387174,
+            0.3445378151260504,
+            0.14073634204275534
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 3,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 1 elements",
+          "duration_ms": 0
+        },
+        {
+          "tool": "verifier",
+          "detail": "Matched the question to a supporting sentence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": null
+    },
+    {
+      "document": "museum",
+      "question": "What was the admission price?",
+      "expected_answer": "Insufficient evidence.",
+      "expected_pages": [],
+      "actual": "(abstained)",
+      "evidence": [],
+      "evidence_status": "insufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "pass": true,
+      "metrics": {
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      "trace": [
+        {
+          "tool": "planner",
+          "detail": "Selected lookup workflow",
+          "duration_ms": 3
+        },
+        {
+          "tool": "search",
+          "detail": "Retrieved 0 elements",
+          "duration_ms": 1
+        },
+        {
+          "tool": "verifier",
+          "detail": "Insufficient supporting evidence",
+          "duration_ms": 0
+        }
+      ],
+      "abstain_reason": "The available passages do not provide enough evidence to answer this question."
+    }
+  ],
+  "structural_checks": {
+    "merged_cells": true,
+    "continued_table": true,
+    "column_reading_order": true
+  },
+  "demo_evaluation": {
+    "rows": [
+      {
+        "category": "Text",
+        "question": "Which regions does Northstar Energy operate in?",
+        "terms": [
+          "North",
+          "Central",
+          "South"
+        ],
+        "page": 1,
+        "expected_answer": "North, Central and South.",
+        "actual": "Northstar Energy operates in three regions: North, Central and South.",
+        "evidence_pages": [
+          1
+        ],
+        "evidence": [
+          {
+            "page": 1,
+            "element_id": "demo_p1_e1",
+            "kind": "text",
+            "evidence_text": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+            "bbox": [
+              0.09243697478991597,
+              0.11282663050853159,
+              0.7134519432773109,
+              0.2166109243651184
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "partial",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 3,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Text",
+        "question": "What did the 2024 strategy prioritise?",
+        "terms": [
+          "grid reliability",
+          "renewable capacity"
+        ],
+        "page": 1,
+        "expected_answer": "Grid reliability and renewable capacity.",
+        "actual": "The 2024 strategy prioritised grid reliability and renewable capacity.",
+        "evidence_pages": [
+          1
+        ],
+        "evidence": [
+          {
+            "page": 1,
+            "element_id": "demo_p1_e1",
+            "kind": "text",
+            "evidence_text": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+            "bbox": [
+              0.09243697478991597,
+              0.11282663050853159,
+              0.7134519432773109,
+              0.2166109243651184
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "partial",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Text",
+        "question": "Where and when did the research centre open?",
+        "terms": [
+          "Bristol",
+          "March 2024"
+        ],
+        "page": 1,
+        "expected_answer": "Bristol, March 2024.",
+        "actual": "The company opened its research centre in Bristol in March 2024.",
+        "evidence_pages": [
+          1
+        ],
+        "evidence": [
+          {
+            "page": 1,
+            "element_id": "demo_p1_e1",
+            "kind": "text",
+            "evidence_text": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+            "bbox": [
+              0.09243697478991597,
+              0.11282663050853159,
+              0.7134519432773109,
+              0.2166109243651184
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "partial",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 10,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "verifier": 7
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Scanned",
+        "question": "What was the inspection date?",
+        "terms": [
+          "14 June 2024"
+        ],
+        "page": 5,
+        "expected_answer": "14 June 2024.",
+        "actual": "Inspection date: 14 June 2024",
+        "evidence_pages": [
+          5
+        ],
+        "evidence": [
+          {
+            "page": 5,
+            "element_id": "demo_p5_e2",
+            "kind": "text",
+            "evidence_text": "Inspection date: 14 June 2024",
+            "bbox": [
+              0.0949579831932773,
+              0.13064133016627077,
+              0.40672268907563025,
+              0.14608076009501186
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "partial",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Scanned",
+        "question": "Who was the inspector?",
+        "terms": [
+          "Elena Brooks"
+        ],
+        "page": 5,
+        "expected_answer": "Elena Brooks.",
+        "actual": "Inspector: Elena Brooks",
+        "evidence_pages": [
+          5
+        ],
+        "evidence": [
+          {
+            "page": 5,
+            "element_id": "demo_p5_e3",
+            "kind": "text",
+            "evidence_text": "Inspector: Elena Brooks",
+            "bbox": [
+              0.0949579831932773,
+              0.166270783847981,
+              0.3411764705882353,
+              0.18171021377672208
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "partial",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Table",
+        "question": "What was North revenue in 2024?",
+        "terms": [
+          "24"
+        ],
+        "page": 2,
+        "expected_answer": "INR 24 lakhs.",
+        "actual": "North · 2024: 24.",
+        "evidence_pages": [
+          2
+        ],
+        "evidence": [
+          {
+            "page": 2,
+            "element_id": "demo_p2_e14",
+            "kind": "table",
+            "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+            "bbox": [
+              0.6218487394957983,
+              0.17220902612826602,
+              0.8907563025210085,
+              0.21971496437054633
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "table": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Table",
+        "question": "What was Central revenue in 2023?",
+        "terms": [
+          "15"
+        ],
+        "page": 2,
+        "expected_answer": "INR 15 lakhs.",
+        "actual": "Central · 2023: 15.",
+        "evidence_pages": [
+          2
+        ],
+        "evidence": [
+          {
+            "page": 2,
+            "element_id": "demo_p2_e14",
+            "kind": "table",
+            "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+            "bbox": [
+              0.3697478991596639,
+              0.21971496437054633,
+              0.6218487394957983,
+              0.2672209026128266
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "table": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Table",
+        "question": "What was South revenue in 2024?",
+        "terms": [
+          "15"
+        ],
+        "page": 2,
+        "expected_answer": "INR 15 lakhs.",
+        "actual": "South · 2024: 15.",
+        "evidence_pages": [
+          2
+        ],
+        "evidence": [
+          {
+            "page": 2,
+            "element_id": "demo_p2_e14",
+            "kind": "table",
+            "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+            "bbox": [
+              0.6218487394957983,
+              0.2672209026128266,
+              0.8907563025210085,
+              0.3147268408551069
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 3,
+          "search": 0,
+          "table": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Table",
+        "question": "What units are used for regional revenue?",
+        "terms": [
+          "INR lakhs"
+        ],
+        "page": 2,
+        "expected_answer": "INR lakhs.",
+        "actual": "Regional revenue | INR lakhs",
+        "evidence_pages": [
+          2
+        ],
+        "evidence": [
+          {
+            "page": 2,
+            "element_id": "demo_p2_e0",
+            "kind": "text",
+            "evidence_text": "Regional revenue | INR lakhs",
+            "bbox": [
+              0.09243697478991597,
+              0.054216153831210104,
+              0.48532099363182774,
+              0.08358907812847943
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "partial",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "table": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Chart",
+        "question": "What was Q1 generation?",
+        "terms": [
+          "12"
+        ],
+        "page": 3,
+        "expected_answer": "12 GWh.",
+        "actual": "Q1: 12 (labelled).",
+        "evidence_pages": [
+          3
+        ],
+        "evidence": [
+          {
+            "page": 3,
+            "element_id": "demo_p3_e10",
+            "kind": "chart",
+            "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+            "bbox": [
+              0.12605042016806722,
+              0.27209026853149126,
+              0.226890756302521,
+              0.45556771103956356
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "chart": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Chart",
+        "question": "What was Q2 generation?",
+        "terms": [
+          "16"
+        ],
+        "page": 3,
+        "expected_answer": "16 GWh.",
+        "actual": "Q2: 16 (labelled).",
+        "evidence_pages": [
+          3
+        ],
+        "evidence": [
+          {
+            "page": 3,
+            "element_id": "demo_p3_e10",
+            "kind": "chart",
+            "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+            "bbox": [
+              0.31092436974789917,
+              0.22933492411343898,
+              0.4117647058823529,
+              0.45556771103956356
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "chart": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Chart",
+        "question": "What was Q3 generation?",
+        "terms": [
+          "20"
+        ],
+        "page": 3,
+        "expected_answer": "20 GWh.",
+        "actual": "Q3: 20 (labelled).",
+        "evidence_pages": [
+          3
+        ],
+        "evidence": [
+          {
+            "page": 3,
+            "element_id": "demo_p3_e10",
+            "kind": "chart",
+            "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+            "bbox": [
+              0.4957983193277311,
+              0.18657957969538672,
+              0.5966386554621849,
+              0.45556771103956356
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "chart": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Chart",
+        "question": "Which quarter had the highest generation?",
+        "terms": [
+          "Q4"
+        ],
+        "page": 3,
+        "expected_answer": "Q4, with 24 GWh.",
+        "actual": "Q4: 24 (labelled).",
+        "evidence_pages": [
+          3
+        ],
+        "evidence": [
+          {
+            "page": 3,
+            "element_id": "demo_p3_e10",
+            "kind": "chart",
+            "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+            "bbox": [
+              0.12605042016806722,
+              0.171021377672209,
+              0.7815126050420168,
+              0.42755344418052255
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "chart": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Chart",
+        "question": "How did generation trend across quarters?",
+        "terms": [
+          "24"
+        ],
+        "page": 3,
+        "expected_answer": "Generation rose from 12 to 24 GWh.",
+        "actual": "Labelled values: Q1: 12, Q2: 16, Q3: 20, Q4: 24.",
+        "evidence_pages": [
+          3
+        ],
+        "evidence": [
+          {
+            "page": 3,
+            "element_id": "demo_p3_e10",
+            "kind": "chart",
+            "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+            "bbox": [
+              0.12605042016806722,
+              0.171021377672209,
+              0.7815126050420168,
+              0.42755344418052255
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "chart": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Chart",
+        "question": "What units are used for generation?",
+        "terms": [
+          "GWh"
+        ],
+        "page": 3,
+        "expected_answer": "GWh.",
+        "actual": "Quarterly generation | GWh",
+        "evidence_pages": [
+          3
+        ],
+        "evidence": [
+          {
+            "page": 3,
+            "element_id": "demo_p3_e0",
+            "kind": "text",
+            "evidence_text": "Quarterly generation | GWh",
+            "bbox": [
+              0.09243697478991597,
+              0.054216153831210104,
+              0.4617848628709296,
+              0.08358907812847943
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "partial",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Diagram",
+        "question": "What feeds the Gateway?",
+        "terms": [
+          "Sensors"
+        ],
+        "page": 4,
+        "expected_answer": "Sensors feed the Gateway.",
+        "actual": "Sensors feed Gateway.",
+        "evidence_pages": [
+          4
+        ],
+        "evidence": [
+          {
+            "page": 4,
+            "element_id": "demo_p4_e4",
+            "kind": "text",
+            "evidence_text": "Figure 2. Sensors feed the Gateway. The Gateway sends data to the Monitor.",
+            "bbox": [
+              0.09243697478991597,
+              0.25317696324436795,
+              0.7274975688517594,
+              0.2711270801245175
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Diagram",
+        "question": "Where does the Gateway send data?",
+        "terms": [
+          "Monitor"
+        ],
+        "page": 4,
+        "expected_answer": "The Gateway sends data to the Monitor.",
+        "actual": "Gateway sends data to Monitor.",
+        "evidence_pages": [
+          4
+        ],
+        "evidence": [
+          {
+            "page": 4,
+            "element_id": "demo_p4_e4",
+            "kind": "text",
+            "evidence_text": "Figure 2. Sensors feed the Gateway. The Gateway sends data to the Monitor.",
+            "bbox": [
+              0.09243697478991597,
+              0.25317696324436795,
+              0.7274975688517594,
+              0.2711270801245175
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Diagram",
+        "question": "What comes after Sensors in the operating flow?",
+        "terms": [
+          "Gateway"
+        ],
+        "page": 4,
+        "expected_answer": "The Gateway.",
+        "actual": "Sensors connects to Gateway.",
+        "evidence_pages": [
+          4
+        ],
+        "evidence": [
+          {
+            "page": 4,
+            "element_id": "demo_p4_e4",
+            "kind": "text",
+            "evidence_text": "Figure 2. Sensors feed the Gateway. The Gateway sends data to the Monitor.",
+            "bbox": [
+              0.09243697478991597,
+              0.25317696324436795,
+              0.7274975688517594,
+              0.2711270801245175
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Numeric",
+        "question": "What is the percentage reduction in unplanned outages?",
+        "terms": [
+          "12"
+        ],
+        "page": 1,
+        "expected_answer": "12 percent.",
+        "actual": "The reliability programme reduced unplanned outages by 12 percent.",
+        "evidence_pages": [
+          1
+        ],
+        "evidence": [
+          {
+            "page": 1,
+            "element_id": "demo_p1_e1",
+            "kind": "text",
+            "evidence_text": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+            "bbox": [
+              0.09243697478991597,
+              0.11282663050853159,
+              0.7134519432773109,
+              0.2166109243651184
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "partial",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Numeric",
+        "question": "What is the difference between Q4 and Q1 generation?",
+        "terms": [
+          "12"
+        ],
+        "page": 3,
+        "expected_answer": "12 GWh.",
+        "actual": "Difference: 12.",
+        "evidence_pages": [
+          3
+        ],
+        "evidence": [
+          {
+            "page": 3,
+            "element_id": "demo_p3_e10",
+            "kind": "chart",
+            "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+            "bbox": [
+              0.12605042016806722,
+              0.171021377672209,
+              0.7815126050420168,
+              0.42755344418052255
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "chart": 0,
+          "calculator": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Numeric",
+        "question": "What is the increase in North revenue from 2023 to 2024?",
+        "terms": [
+          "6"
+        ],
+        "page": 2,
+        "expected_answer": "INR 6 lakhs.",
+        "actual": "North: 6.",
+        "evidence_pages": [
+          2
+        ],
+        "evidence": [
+          {
+            "page": 2,
+            "element_id": "demo_p2_e14",
+            "kind": "table",
+            "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+            "bbox": [
+              0.09243697478991597,
+              0.12470308788598575,
+              0.8907563025210085,
+              0.3147268408551069
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "sufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 4,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "table": 0,
+          "calculator": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Cross-page",
+        "question": "Who is the chief operating officer and what was North revenue in 2024?",
+        "terms": [
+          "Maya Chen",
+          "24"
+        ],
+        "page": 2,
+        "expected_answer": "Maya Chen; North revenue was INR 24 lakhs.",
+        "actual": "The chief operating officer is Maya Chen.\nNorth · 2024: 24.",
+        "evidence_pages": [
+          1,
+          2
+        ],
+        "evidence": [
+          {
+            "page": 1,
+            "element_id": "demo_p1_e1",
+            "kind": "text",
+            "evidence_text": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+            "bbox": [
+              0.09243697478991597,
+              0.11282663050853159,
+              0.7134519432773109,
+              0.2166109243651184
+            ],
+            "value_type": null
+          },
+          {
+            "page": 2,
+            "element_id": "demo_p2_e14",
+            "kind": "table",
+            "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+            "bbox": [
+              0.6218487394957983,
+              0.17220902612826602,
+              0.8907563025210085,
+              0.21971496437054633
+            ],
+            "value_type": "labelled"
+          }
+        ],
+        "evidence_status": "partial",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 9,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "table": 0,
+          "verify": 6
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Insufficient",
+        "question": "What was Northstar revenue in 2025?",
+        "terms": [],
+        "page": 0,
+        "expected_answer": "Insufficient evidence.",
+        "actual": "(abstained)",
+        "evidence_pages": [],
+        "evidence": [],
+        "evidence_status": "insufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "table": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Insufficient",
+        "question": "Who was the chief financial officer?",
+        "terms": [],
+        "page": 0,
+        "expected_answer": "Insufficient evidence.",
+        "actual": "(abstained)",
+        "evidence_pages": [],
+        "evidence": [],
+        "evidence_status": "insufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Insufficient",
+        "question": "What was the share price in December 2024?",
+        "terms": [],
+        "page": 0,
+        "expected_answer": "Insufficient evidence.",
+        "actual": "(abstained)",
+        "evidence_pages": [],
+        "evidence": [],
+        "evidence_status": "insufficient",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 1,
+          "verifier": 1
+        },
+        "cost_by_stage": {}
+      },
+      {
+        "category": "Ambiguous",
+        "question": "What is the revenue?",
+        "terms": [
+          "revenue"
+        ],
+        "page": 2,
+        "expected_answer": "The table contains regional revenue in INR lakhs; specify a region and year for one value.",
+        "actual": "Matching revenue table:\nRegion | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+        "evidence_pages": [
+          2
+        ],
+        "evidence": [
+          {
+            "page": 2,
+            "element_id": "demo_p2_e14",
+            "kind": "table",
+            "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+            "bbox": [
+              0.09243697478991597,
+              0.12470308788598575,
+              0.8907563025210085,
+              0.3147268408551069
+            ],
+            "value_type": null
+          }
+        ],
+        "evidence_status": "partial",
+        "answer_correct": true,
+        "source_correct": true,
+        "status_correct": true,
+        "pass": true,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 3,
+        "stage_ms": {
+          "planner": 2,
+          "search": 0,
+          "table": 0,
+          "verifier": 0
+        },
+        "cost_by_stage": {}
+      }
+    ],
+    "accuracy": 1.0,
+    "source_accuracy": 1.0,
+    "abstention_precision": 1.0
+  },
+  "accuracy": 1.0
+}

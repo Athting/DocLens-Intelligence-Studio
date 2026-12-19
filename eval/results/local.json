@@ -1,0 +1,687 @@
+{
+  "rows": [
+    {
+      "category": "Text",
+      "question": "Which regions does Northstar Energy operate in?",
+      "terms": [
+        "North",
+        "Central",
+        "South"
+      ],
+      "page": 1,
+      "actual": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+      "evidence_pages": [
+        1
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 15,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 15
+      }
+    },
+    {
+      "category": "Text",
+      "question": "What did the 2024 strategy prioritise?",
+      "terms": [
+        "grid reliability",
+        "renewable capacity"
+      ],
+      "page": 1,
+      "actual": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+      "evidence_pages": [
+        1
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 16,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 16
+      }
+    },
+    {
+      "category": "Text",
+      "question": "Where and when did the research centre open?",
+      "terms": [
+        "Bristol",
+        "March 2024"
+      ],
+      "page": 1,
+      "actual": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+      "evidence_pages": [
+        1
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 16,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 16
+      }
+    },
+    {
+      "category": "Scanned",
+      "question": "What was the inspection date?",
+      "terms": [
+        "14 June 2024"
+      ],
+      "page": 5,
+      "actual": "(abstained)",
+      "evidence_pages": [],
+      "evidence_status": "insufficient",
+      "answer_correct": false,
+      "source_correct": false,
+      "status_correct": false,
+      "pass": false,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Scanned",
+      "question": "Who was the inspector?",
+      "terms": [
+        "Elena Brooks"
+      ],
+      "page": 5,
+      "actual": "(abstained)",
+      "evidence_pages": [],
+      "evidence_status": "insufficient",
+      "answer_correct": false,
+      "source_correct": false,
+      "status_correct": false,
+      "pass": false,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Table",
+      "question": "What was North revenue in 2024?",
+      "terms": [
+        "24"
+      ],
+      "page": 2,
+      "actual": "North \u00b7 2024: 24.",
+      "evidence_pages": [
+        2
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "table": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Table",
+      "question": "What was Central revenue in 2023?",
+      "terms": [
+        "15"
+      ],
+      "page": 2,
+      "actual": "Central \u00b7 2023: 15.",
+      "evidence_pages": [
+        2
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "table": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Table",
+      "question": "What was South revenue in 2024?",
+      "terms": [
+        "15"
+      ],
+      "page": 2,
+      "actual": "South \u00b7 2024: 15.",
+      "evidence_pages": [
+        2
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "table": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Table",
+      "question": "What units are used for regional revenue?",
+      "terms": [
+        "INR lakhs"
+      ],
+      "page": 2,
+      "actual": "Regional revenue | INR lakhs",
+      "evidence_pages": [
+        2
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "table": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Chart",
+      "question": "What was Q1 generation?",
+      "terms": [
+        "12"
+      ],
+      "page": 3,
+      "actual": "Q1: 12 (labelled).",
+      "evidence_pages": [
+        3
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 16,
+      "stage_ms": {
+        "planner": 0,
+        "search": 16,
+        "chart": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Chart",
+      "question": "What was Q2 generation?",
+      "terms": [
+        "16"
+      ],
+      "page": 3,
+      "actual": "Q2: 16 (labelled).",
+      "evidence_pages": [
+        3
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "chart": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Chart",
+      "question": "What was Q3 generation?",
+      "terms": [
+        "20"
+      ],
+      "page": 3,
+      "actual": "Q3: 20 (labelled).",
+      "evidence_pages": [
+        3
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "chart": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Chart",
+      "question": "Which quarter had the highest generation?",
+      "terms": [
+        "Q4"
+      ],
+      "page": 3,
+      "actual": "Q4: 24 (labelled).",
+      "evidence_pages": [
+        3
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "chart": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Chart",
+      "question": "How did generation trend across quarters?",
+      "terms": [
+        "24"
+      ],
+      "page": 3,
+      "actual": "Labelled values: Q1: 12, Q2: 16, Q3: 20, Q4: 24.",
+      "evidence_pages": [
+        3
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 16,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "chart": 0,
+        "verifier": 16
+      }
+    },
+    {
+      "category": "Chart",
+      "question": "What units are used for generation?",
+      "terms": [
+        "GWh"
+      ],
+      "page": 3,
+      "actual": "Quarterly generation | GWh",
+      "evidence_pages": [
+        3
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Diagram",
+      "question": "What feeds the Gateway?",
+      "terms": [
+        "Sensors"
+      ],
+      "page": 4,
+      "actual": "Sensors feed Gateway.",
+      "evidence_pages": [
+        4
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Diagram",
+      "question": "Where does the Gateway send data?",
+      "terms": [
+        "Monitor"
+      ],
+      "page": 4,
+      "actual": "Gateway sends data to Monitor.",
+      "evidence_pages": [
+        4
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Diagram",
+      "question": "What comes after Sensors in the operating flow?",
+      "terms": [
+        "Gateway"
+      ],
+      "page": 4,
+      "actual": "Sensors connects to Gateway.",
+      "evidence_pages": [
+        4
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 16,
+      "stage_ms": {
+        "planner": 16,
+        "search": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Numeric",
+      "question": "What is the percentage reduction in unplanned outages?",
+      "terms": [
+        "12"
+      ],
+      "page": 1,
+      "actual": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+      "evidence_pages": [
+        1
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Numeric",
+      "question": "What is the difference between Q4 and Q1 generation?",
+      "terms": [
+        "12"
+      ],
+      "page": 3,
+      "actual": "Difference: 12.",
+      "evidence_pages": [
+        3
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "chart": 0,
+        "calculator": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Numeric",
+      "question": "What is the increase in North revenue from 2023 to 2024?",
+      "terms": [
+        "6"
+      ],
+      "page": 2,
+      "actual": "North: 6.",
+      "evidence_pages": [
+        2
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "table": 0,
+        "calculator": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Cross-page",
+      "question": "Who is the chief operating officer and what was North revenue in 2024?",
+      "terms": [
+        "Maya Chen",
+        "24"
+      ],
+      "page": 2,
+      "actual": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.\nNorth \u00b7 2024: 24.",
+      "evidence_pages": [
+        1,
+        2
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 16,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "table": 0,
+        "verify": 16
+      }
+    },
+    {
+      "category": "Insufficient",
+      "question": "What was Northstar revenue in 2025?",
+      "terms": [],
+      "page": 0,
+      "actual": "(abstained)",
+      "evidence_pages": [],
+      "evidence_status": "insufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Insufficient",
+      "question": "Who was the chief financial officer?",
+      "terms": [],
+      "page": 0,
+      "actual": "(abstained)",
+      "evidence_pages": [],
+      "evidence_status": "insufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Insufficient",
+      "question": "What was the share price in December 2024?",
+      "terms": [],
+      "page": 0,
+      "actual": "(abstained)",
+      "evidence_pages": [],
+      "evidence_status": "insufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 0,
+      "stage_ms": {
+        "planner": 0,
+        "search": 0,
+        "verifier": 0
+      }
+    },
+    {
+      "category": "Ambiguous",
+      "question": "What is the revenue?",
+      "terms": [
+        "revenue"
+      ],
+      "page": 2,
+      "actual": "Regional revenue | INR lakhs",
+      "evidence_pages": [
+        2
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 16,
+      "stage_ms": {
+        "planner": 16,
+        "search": 0,
+        "verifier": 0
+      }
+    }
+  ],
+  "accuracy": 0.9230769230769231,
+  "source_accuracy": 0.9230769230769231,
+  "abstention_precision": 0.6
+}

@@ -1,0 +1,235 @@
+[
+  {
+    "category": "Text",
+    "question": "Which regions does Northstar Energy operate in?",
+    "terms": [
+      "North",
+      "Central",
+      "South"
+    ],
+    "page": 1,
+    "expected_answer": "North, Central and South."
+  },
+  {
+    "category": "Text",
+    "question": "What did the 2024 strategy prioritise?",
+    "terms": [
+      "grid reliability",
+      "renewable capacity"
+    ],
+    "page": 1,
+    "expected_answer": "Grid reliability and renewable capacity."
+  },
+  {
+    "category": "Text",
+    "question": "Where and when did the research centre open?",
+    "terms": [
+      "Bristol",
+      "March 2024"
+    ],
+    "page": 1,
+    "expected_answer": "Bristol, March 2024."
+  },
+  {
+    "category": "Scanned",
+    "question": "What was the inspection date?",
+    "terms": [
+      "14 June 2024"
+    ],
+    "page": 5,
+    "expected_answer": "14 June 2024."
+  },
+  {
+    "category": "Scanned",
+    "question": "Who was the inspector?",
+    "terms": [
+      "Elena Brooks"
+    ],
+    "page": 5,
+    "expected_answer": "Elena Brooks."
+  },
+  {
+    "category": "Table",
+    "question": "What was North revenue in 2024?",
+    "terms": [
+      "24"
+    ],
+    "page": 2,
+    "expected_answer": "INR 24 lakhs."
+  },
+  {
+    "category": "Table",
+    "question": "What was Central revenue in 2023?",
+    "terms": [
+      "15"
+    ],
+    "page": 2,
+    "expected_answer": "INR 15 lakhs."
+  },
+  {
+    "category": "Table",
+    "question": "What was South revenue in 2024?",
+    "terms": [
+      "15"
+    ],
+    "page": 2,
+    "expected_answer": "INR 15 lakhs."
+  },
+  {
+    "category": "Table",
+    "question": "What units are used for regional revenue?",
+    "terms": [
+      "INR lakhs"
+    ],
+    "page": 2,
+    "expected_answer": "INR lakhs."
+  },
+  {
+    "category": "Chart",
+    "question": "What was Q1 generation?",
+    "terms": [
+      "12"
+    ],
+    "page": 3,
+    "expected_answer": "12 GWh."
+  },
+  {
+    "category": "Chart",
+    "question": "What was Q2 generation?",
+    "terms": [
+      "16"
+    ],
+    "page": 3,
+    "expected_answer": "16 GWh."
+  },
+  {
+    "category": "Chart",
+    "question": "What was Q3 generation?",
+    "terms": [
+      "20"
+    ],
+    "page": 3,
+    "expected_answer": "20 GWh."
+  },
+  {
+    "category": "Chart",
+    "question": "Which quarter had the highest generation?",
+    "terms": [
+      "Q4"
+    ],
+    "page": 3,
+    "expected_answer": "Q4, with 24 GWh."
+  },
+  {
+    "category": "Chart",
+    "question": "How did generation trend across quarters?",
+    "terms": [
+      "24"
+    ],
+    "page": 3,
+    "expected_answer": "Generation rose from 12 to 24 GWh."
+  },
+  {
+    "category": "Chart",
+    "question": "What units are used for generation?",
+    "terms": [
+      "GWh"
+    ],
+    "page": 3,
+    "expected_answer": "GWh."
+  },
+  {
+    "category": "Diagram",
+    "question": "What feeds the Gateway?",
+    "terms": [
+      "Sensors"
+    ],
+    "page": 4,
+    "expected_answer": "Sensors feed the Gateway."
+  },
+  {
+    "category": "Diagram",
+    "question": "Where does the Gateway send data?",
+    "terms": [
+      "Monitor"
+    ],
+    "page": 4,
+    "expected_answer": "The Gateway sends data to the Monitor."
+  },
+  {
+    "category": "Diagram",
+    "question": "What comes after Sensors in the operating flow?",
+    "terms": [
+      "Gateway"
+    ],
+    "page": 4,
+    "expected_answer": "The Gateway."
+  },
+  {
+    "category": "Numeric",
+    "question": "What is the percentage reduction in unplanned outages?",
+    "terms": [
+      "12"
+    ],
+    "page": 1,
+    "expected_answer": "12 percent."
+  },
+  {
+    "category": "Numeric",
+    "question": "What is the difference between Q4 and Q1 generation?",
+    "terms": [
+      "12"
+    ],
+    "page": 3,
+    "expected_answer": "12 GWh."
+  },
+  {
+    "category": "Numeric",
+    "question": "What is the increase in North revenue from 2023 to 2024?",
+    "terms": [
+      "6"
+    ],
+    "page": 2,
+    "expected_answer": "INR 6 lakhs."
+  },
+  {
+    "category": "Cross-page",
+    "question": "Who is the chief operating officer and what was North revenue in 2024?",
+    "terms": [
+      "Maya Chen",
+      "24"
+    ],
+    "page": 2,
+    "expected_answer": "Maya Chen; North revenue was INR 24 lakhs."
+  },
+  {
+    "category": "Insufficient",
+    "question": "What was Northstar revenue in 2025?",
+    "terms": [],
+    "page": 0,
+    "expected_answer": "Insufficient evidence."
+  },
+  {
+    "category": "Insufficient",
+    "question": "Who was the chief financial officer?",
+    "terms": [],
+    "page": 0,
+    "expected_answer": "Insufficient evidence."
+  },
+  {
+    "category": "Insufficient",
+    "question": "What was the share price in December 2024?",
+    "terms": [],
+    "page": 0,
+    "expected_answer": "Insufficient evidence."
+  },
+  {
+    "category": "Ambiguous",
+    "question": "What is the revenue?",
+    "terms": [
+      "revenue"
+    ],
+    "page": 2,
+    "expected_answer": "The table contains regional revenue in INR lakhs; specify a region and year for one value."
+  }
+]

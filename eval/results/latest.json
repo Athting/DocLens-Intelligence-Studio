@@ -1,0 +1,1106 @@
+{
+  "rows": [
+    {
+      "category": "Text",
+      "question": "Which regions does Northstar Energy operate in?",
+      "terms": [
+        "North",
+        "Central",
+        "South"
+      ],
+      "page": 1,
+      "expected_answer": "North, Central and South.",
+      "actual": "Northstar Energy operates in three regions: North, Central and South.",
+      "evidence_pages": [
+        1
+      ],
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "demo_p1_e1",
+          "kind": "text",
+          "evidence_text": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+          "bbox": [
+            0.09243697478991597,
+            0.11282663050853159,
+            0.7134519432773109,
+            0.2166109243651184
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 4,
+      "stage_ms": {
+        "planner": 3,
+        "search": 1,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Text",
+      "question": "What did the 2024 strategy prioritise?",
+      "terms": [
+        "grid reliability",
+        "renewable capacity"
+      ],
+      "page": 1,
+      "expected_answer": "Grid reliability and renewable capacity.",
+      "actual": "The 2024 strategy prioritised grid reliability and renewable capacity.",
+      "evidence_pages": [
+        1
+      ],
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "demo_p1_e1",
+          "kind": "text",
+          "evidence_text": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+          "bbox": [
+            0.09243697478991597,
+            0.11282663050853159,
+            0.7134519432773109,
+            0.2166109243651184
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Text",
+      "question": "Where and when did the research centre open?",
+      "terms": [
+        "Bristol",
+        "March 2024"
+      ],
+      "page": 1,
+      "expected_answer": "Bristol, March 2024.",
+      "actual": "The company opened its research centre in Bristol in March 2024.",
+      "evidence_pages": [
+        1
+      ],
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "demo_p1_e1",
+          "kind": "text",
+          "evidence_text": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+          "bbox": [
+            0.09243697478991597,
+            0.11282663050853159,
+            0.7134519432773109,
+            0.2166109243651184
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 10,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "verifier": 7
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Scanned",
+      "question": "What was the inspection date?",
+      "terms": [
+        "14 June 2024"
+      ],
+      "page": 5,
+      "expected_answer": "14 June 2024.",
+      "actual": "Inspection date: 14 June 2024",
+      "evidence_pages": [
+        5
+      ],
+      "evidence": [
+        {
+          "page": 5,
+          "element_id": "demo_p5_e2",
+          "kind": "text",
+          "evidence_text": "Inspection date: 14 June 2024",
+          "bbox": [
+            0.0949579831932773,
+            0.13064133016627077,
+            0.40672268907563025,
+            0.14608076009501186
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Scanned",
+      "question": "Who was the inspector?",
+      "terms": [
+        "Elena Brooks"
+      ],
+      "page": 5,
+      "expected_answer": "Elena Brooks.",
+      "actual": "Inspector: Elena Brooks",
+      "evidence_pages": [
+        5
+      ],
+      "evidence": [
+        {
+          "page": 5,
+          "element_id": "demo_p5_e3",
+          "kind": "text",
+          "evidence_text": "Inspector: Elena Brooks",
+          "bbox": [
+            0.0949579831932773,
+            0.166270783847981,
+            0.3411764705882353,
+            0.18171021377672208
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Table",
+      "question": "What was North revenue in 2024?",
+      "terms": [
+        "24"
+      ],
+      "page": 2,
+      "expected_answer": "INR 24 lakhs.",
+      "actual": "North · 2024: 24.",
+      "evidence_pages": [
+        2
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "demo_p2_e14",
+          "kind": "table",
+          "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+          "bbox": [
+            0.6218487394957983,
+            0.17220902612826602,
+            0.8907563025210085,
+            0.21971496437054633
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "table": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Table",
+      "question": "What was Central revenue in 2023?",
+      "terms": [
+        "15"
+      ],
+      "page": 2,
+      "expected_answer": "INR 15 lakhs.",
+      "actual": "Central · 2023: 15.",
+      "evidence_pages": [
+        2
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "demo_p2_e14",
+          "kind": "table",
+          "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+          "bbox": [
+            0.3697478991596639,
+            0.21971496437054633,
+            0.6218487394957983,
+            0.2672209026128266
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "table": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Table",
+      "question": "What was South revenue in 2024?",
+      "terms": [
+        "15"
+      ],
+      "page": 2,
+      "expected_answer": "INR 15 lakhs.",
+      "actual": "South · 2024: 15.",
+      "evidence_pages": [
+        2
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "demo_p2_e14",
+          "kind": "table",
+          "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+          "bbox": [
+            0.6218487394957983,
+            0.2672209026128266,
+            0.8907563025210085,
+            0.3147268408551069
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 3,
+        "search": 0,
+        "table": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Table",
+      "question": "What units are used for regional revenue?",
+      "terms": [
+        "INR lakhs"
+      ],
+      "page": 2,
+      "expected_answer": "INR lakhs.",
+      "actual": "Regional revenue | INR lakhs",
+      "evidence_pages": [
+        2
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "demo_p2_e0",
+          "kind": "text",
+          "evidence_text": "Regional revenue | INR lakhs",
+          "bbox": [
+            0.09243697478991597,
+            0.054216153831210104,
+            0.48532099363182774,
+            0.08358907812847943
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "table": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Chart",
+      "question": "What was Q1 generation?",
+      "terms": [
+        "12"
+      ],
+      "page": 3,
+      "expected_answer": "12 GWh.",
+      "actual": "Q1: 12 (labelled).",
+      "evidence_pages": [
+        3
+      ],
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "demo_p3_e10",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+          "bbox": [
+            0.12605042016806722,
+            0.27209026853149126,
+            0.226890756302521,
+            0.45556771103956356
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "chart": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Chart",
+      "question": "What was Q2 generation?",
+      "terms": [
+        "16"
+      ],
+      "page": 3,
+      "expected_answer": "16 GWh.",
+      "actual": "Q2: 16 (labelled).",
+      "evidence_pages": [
+        3
+      ],
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "demo_p3_e10",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+          "bbox": [
+            0.31092436974789917,
+            0.22933492411343898,
+            0.4117647058823529,
+            0.45556771103956356
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "chart": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Chart",
+      "question": "What was Q3 generation?",
+      "terms": [
+        "20"
+      ],
+      "page": 3,
+      "expected_answer": "20 GWh.",
+      "actual": "Q3: 20 (labelled).",
+      "evidence_pages": [
+        3
+      ],
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "demo_p3_e10",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+          "bbox": [
+            0.4957983193277311,
+            0.18657957969538672,
+            0.5966386554621849,
+            0.45556771103956356
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "chart": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Chart",
+      "question": "Which quarter had the highest generation?",
+      "terms": [
+        "Q4"
+      ],
+      "page": 3,
+      "expected_answer": "Q4, with 24 GWh.",
+      "actual": "Q4: 24 (labelled).",
+      "evidence_pages": [
+        3
+      ],
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "demo_p3_e10",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+          "bbox": [
+            0.12605042016806722,
+            0.171021377672209,
+            0.7815126050420168,
+            0.42755344418052255
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "chart": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Chart",
+      "question": "How did generation trend across quarters?",
+      "terms": [
+        "24"
+      ],
+      "page": 3,
+      "expected_answer": "Generation rose from 12 to 24 GWh.",
+      "actual": "Labelled values: Q1: 12, Q2: 16, Q3: 20, Q4: 24.",
+      "evidence_pages": [
+        3
+      ],
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "demo_p3_e10",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+          "bbox": [
+            0.12605042016806722,
+            0.171021377672209,
+            0.7815126050420168,
+            0.42755344418052255
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "chart": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Chart",
+      "question": "What units are used for generation?",
+      "terms": [
+        "GWh"
+      ],
+      "page": 3,
+      "expected_answer": "GWh.",
+      "actual": "Quarterly generation | GWh",
+      "evidence_pages": [
+        3
+      ],
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "demo_p3_e0",
+          "kind": "text",
+          "evidence_text": "Quarterly generation | GWh",
+          "bbox": [
+            0.09243697478991597,
+            0.054216153831210104,
+            0.4617848628709296,
+            0.08358907812847943
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Diagram",
+      "question": "What feeds the Gateway?",
+      "terms": [
+        "Sensors"
+      ],
+      "page": 4,
+      "expected_answer": "Sensors feed the Gateway.",
+      "actual": "Sensors feed Gateway.",
+      "evidence_pages": [
+        4
+      ],
+      "evidence": [
+        {
+          "page": 4,
+          "element_id": "demo_p4_e4",
+          "kind": "text",
+          "evidence_text": "Figure 2. Sensors feed the Gateway. The Gateway sends data to the Monitor.",
+          "bbox": [
+            0.09243697478991597,
+            0.25317696324436795,
+            0.7274975688517594,
+            0.2711270801245175
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Diagram",
+      "question": "Where does the Gateway send data?",
+      "terms": [
+        "Monitor"
+      ],
+      "page": 4,
+      "expected_answer": "The Gateway sends data to the Monitor.",
+      "actual": "Gateway sends data to Monitor.",
+      "evidence_pages": [
+        4
+      ],
+      "evidence": [
+        {
+          "page": 4,
+          "element_id": "demo_p4_e4",
+          "kind": "text",
+          "evidence_text": "Figure 2. Sensors feed the Gateway. The Gateway sends data to the Monitor.",
+          "bbox": [
+            0.09243697478991597,
+            0.25317696324436795,
+            0.7274975688517594,
+            0.2711270801245175
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Diagram",
+      "question": "What comes after Sensors in the operating flow?",
+      "terms": [
+        "Gateway"
+      ],
+      "page": 4,
+      "expected_answer": "The Gateway.",
+      "actual": "Sensors connects to Gateway.",
+      "evidence_pages": [
+        4
+      ],
+      "evidence": [
+        {
+          "page": 4,
+          "element_id": "demo_p4_e4",
+          "kind": "text",
+          "evidence_text": "Figure 2. Sensors feed the Gateway. The Gateway sends data to the Monitor.",
+          "bbox": [
+            0.09243697478991597,
+            0.25317696324436795,
+            0.7274975688517594,
+            0.2711270801245175
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Numeric",
+      "question": "What is the percentage reduction in unplanned outages?",
+      "terms": [
+        "12"
+      ],
+      "page": 1,
+      "expected_answer": "12 percent.",
+      "actual": "The reliability programme reduced unplanned outages by 12 percent.",
+      "evidence_pages": [
+        1
+      ],
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "demo_p1_e1",
+          "kind": "text",
+          "evidence_text": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+          "bbox": [
+            0.09243697478991597,
+            0.11282663050853159,
+            0.7134519432773109,
+            0.2166109243651184
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Numeric",
+      "question": "What is the difference between Q4 and Q1 generation?",
+      "terms": [
+        "12"
+      ],
+      "page": 3,
+      "expected_answer": "12 GWh.",
+      "actual": "Difference: 12.",
+      "evidence_pages": [
+        3
+      ],
+      "evidence": [
+        {
+          "page": 3,
+          "element_id": "demo_p3_e10",
+          "kind": "chart",
+          "evidence_text": "Chart or diagram on page 3 Quarterly generation | GWh 16 12 20 Q1 Q2 Q3 Figure 1. Quarterly generation in GWh, 2024. 24 Q4",
+          "bbox": [
+            0.12605042016806722,
+            0.171021377672209,
+            0.7815126050420168,
+            0.42755344418052255
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "chart": 0,
+        "calculator": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Numeric",
+      "question": "What is the increase in North revenue from 2023 to 2024?",
+      "terms": [
+        "6"
+      ],
+      "page": 2,
+      "expected_answer": "INR 6 lakhs.",
+      "actual": "North: 6.",
+      "evidence_pages": [
+        2
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "demo_p2_e14",
+          "kind": "table",
+          "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+          "bbox": [
+            0.09243697478991597,
+            0.12470308788598575,
+            0.8907563025210085,
+            0.3147268408551069
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "sufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 4,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "table": 0,
+        "calculator": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Cross-page",
+      "question": "Who is the chief operating officer and what was North revenue in 2024?",
+      "terms": [
+        "Maya Chen",
+        "24"
+      ],
+      "page": 2,
+      "expected_answer": "Maya Chen; North revenue was INR 24 lakhs.",
+      "actual": "The chief operating officer is Maya Chen.\nNorth · 2024: 24.",
+      "evidence_pages": [
+        1,
+        2
+      ],
+      "evidence": [
+        {
+          "page": 1,
+          "element_id": "demo_p1_e1",
+          "kind": "text",
+          "evidence_text": "Northstar Energy operates in three regions: North, Central and South.\nThe 2024 strategy prioritised grid reliability and renewable capacity.\nThe company opened its research centre in Bristol in March 2024.\nThe chief operating officer is Maya Chen.\nThe reliability programme reduced unplanned outages by 12 percent.",
+          "bbox": [
+            0.09243697478991597,
+            0.11282663050853159,
+            0.7134519432773109,
+            0.2166109243651184
+          ],
+          "value_type": null
+        },
+        {
+          "page": 2,
+          "element_id": "demo_p2_e14",
+          "kind": "table",
+          "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+          "bbox": [
+            0.6218487394957983,
+            0.17220902612826602,
+            0.8907563025210085,
+            0.21971496437054633
+          ],
+          "value_type": "labelled"
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 9,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "table": 0,
+        "verify": 6
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Insufficient",
+      "question": "What was Northstar revenue in 2025?",
+      "terms": [],
+      "page": 0,
+      "expected_answer": "Insufficient evidence.",
+      "actual": "(abstained)",
+      "evidence_pages": [],
+      "evidence": [],
+      "evidence_status": "insufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "table": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Insufficient",
+      "question": "Who was the chief financial officer?",
+      "terms": [],
+      "page": 0,
+      "expected_answer": "Insufficient evidence.",
+      "actual": "(abstained)",
+      "evidence_pages": [],
+      "evidence": [],
+      "evidence_status": "insufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Insufficient",
+      "question": "What was the share price in December 2024?",
+      "terms": [],
+      "page": 0,
+      "expected_answer": "Insufficient evidence.",
+      "actual": "(abstained)",
+      "evidence_pages": [],
+      "evidence": [],
+      "evidence_status": "insufficient",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 1,
+        "verifier": 1
+      },
+      "cost_by_stage": {}
+    },
+    {
+      "category": "Ambiguous",
+      "question": "What is the revenue?",
+      "terms": [
+        "revenue"
+      ],
+      "page": 2,
+      "expected_answer": "The table contains regional revenue in INR lakhs; specify a region and year for one value.",
+      "actual": "Matching revenue table:\nRegion | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+      "evidence_pages": [
+        2
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "element_id": "demo_p2_e14",
+          "kind": "table",
+          "evidence_text": "Region | 2023 | 2024\nNorth | 18 | 24\nCentral | 15 | 18\nSouth | 12 | 15",
+          "bbox": [
+            0.09243697478991597,
+            0.12470308788598575,
+            0.8907563025210085,
+            0.3147268408551069
+          ],
+          "value_type": null
+        }
+      ],
+      "evidence_status": "partial",
+      "answer_correct": true,
+      "source_correct": true,
+      "status_correct": true,
+      "pass": true,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0.0,
+      "latency_ms": 3,
+      "stage_ms": {
+        "planner": 2,
+        "search": 0,
+        "table": 0,
+        "verifier": 0
+      },
+      "cost_by_stage": {}
+    }
+  ],
+  "accuracy": 1.0,
+  "source_accuracy": 1.0,
+  "abstention_precision": 1.0
+}

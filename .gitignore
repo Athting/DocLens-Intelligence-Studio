@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+.env
+node_modules/
+.next/
+*.log
+tmp/
+
+# Local evaluations of user-supplied PDFs
+/eval/external_cases.private.json
+/eval/results/external-*.json

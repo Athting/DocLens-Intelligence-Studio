@@ -1,0 +1,6 @@
+[
+  {"document":"DocLens Demo.pdf","question":"Who is the chief operating officer?","expected_answer":"Maya Chen.","terms":["Maya Chen"],"pages":[1]},
+  {"document":"DocLens Demo.pdf","question":"What was North revenue in 2024?","expected_answer":"INR 24 lakhs.","terms":["24"],"pages":[2]},
+  {"document":"DocLens Demo.pdf","question":"Which quarter had the highest generation?","expected_answer":"Q4, with 24 GWh.","terms":["Q4"],"pages":[3]},
+  {"document":"DocLens Demo.pdf","question":"What was the share price in December 2024?","expected_answer":"Insufficient evidence.","terms":[],"pages":[]}
+]
